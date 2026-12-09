@@ -155,6 +155,13 @@ single-source search alone.
 Full per-source fields, licensing, and caveats live in
 [`docs/data-sources.md`](docs/data-sources.md).
 
+**Coverage gap: no US corporate registry.** The source set is offshore and UK. GLEIF's US LEI
+coverage is thin, and OpenSanctions carries OFAC listings, not a listed entity's US corporate footprint.
+So a US company in an ICIJ cluster has no US registry anchor to resolve against, and the join-novelty and
+discovery numbers above say nothing about US-anchored structures. The natural additions are free bulk
+sources (SEC EDGAR / CIK, SAM.gov exclusions, IRS EO BMF, HHS OIG LEIE, CMS NPI), which keep a run
+reproducible. Raised in [goldenmatch#2351](https://github.com/benseverndev-oss/goldenmatch/issues/2351).
+
 ## Quickstart
 
 ```bash
